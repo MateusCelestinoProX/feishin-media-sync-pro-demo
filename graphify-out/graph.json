@@ -12250,7 +12250,7 @@
       "file_type": "code",
       "norm_label": "checkapkprompt()",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L133"
+      "source_location": "L134"
     },
     {
       "id": "demo_sync_ui_closeapkmodal",
@@ -12262,7 +12262,7 @@
       "file_type": "code",
       "norm_label": "closeapkmodal()",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L127"
+      "source_location": "L128"
     },
     {
       "id": "demo_sync_ui_createapkmodal",
@@ -12274,7 +12274,7 @@
       "file_type": "code",
       "norm_label": "createapkmodal()",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L83"
+      "source_location": "L84"
     },
     {
       "id": "demo_sync_ui_createnoticebar",
@@ -12310,7 +12310,7 @@
       "file_type": "code",
       "norm_label": "exitsplash()",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L73"
+      "source_location": "L74"
     },
     {
       "id": "demo_sync_ui_openapkmodal",
@@ -12322,7 +12322,7 @@
       "file_type": "code",
       "norm_label": "openapkmodal()",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L122"
+      "source_location": "L123"
     },
     {
       "id": "android_app_src_main_assets_js_vendor_three_min_h",
@@ -93899,7 +93899,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L77",
+      "source_location": "L78",
       "weight": 1.0
     },
     {
@@ -137638,7 +137638,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "demo-sync-ui.js",
-      "source_location": "L122",
+      "source_location": "L123",
       "weight": 1.0
     },
     {
@@ -137649,7 +137649,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "demo-sync-ui.js",
-      "source_location": "L127",
+      "source_location": "L128",
       "weight": 1.0
     },
     {
@@ -137660,7 +137660,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "demo-sync-ui.js",
-      "source_location": "L133",
+      "source_location": "L134",
       "weight": 1.0
     },
     {
@@ -137682,7 +137682,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "demo-sync-ui.js",
-      "source_location": "L83",
+      "source_location": "L84",
       "weight": 1.0
     },
     {
@@ -184784,7 +184784,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L135",
+      "source_location": "L136",
       "weight": 1.0
     },
     {
@@ -184796,7 +184796,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L115",
+      "source_location": "L116",
       "weight": 1.0
     },
     {
@@ -184808,7 +184808,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "demo-sync-ui.js",
-      "source_location": "L69",
+      "source_location": "L70",
       "weight": 1.0
     },
     {
@@ -189457,5 +189457,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "e059502904afe128c4128c2d07bfff1119711490"
+  "built_at_commit": "c37c22e5e6ee08fbf62d75cbfd598ccbd60a55b0"
 }

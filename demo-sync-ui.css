@@ -125,7 +125,9 @@ body.has-demo-notice .app-layout {
     position: fixed;
     inset: 0;
     z-index: 999999;
-    background: radial-gradient(circle at 50% 35%, #181135 0%, #0a0614 50%, #040208 100%);
+    background: rgba(0, 0, 0, 0.18);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -138,57 +140,85 @@ body.has-demo-notice .app-layout {
 
 #sync-demo-splash.splash-exit {
     opacity: 0;
-    transform: scale(1.05);
-    filter: blur(12px);
+    transform: scale(1.04);
+    filter: blur(16px);
     pointer-events: none;
 }
 
-.sync-splash-ring {
-    width: 80px;
-    height: 80px;
+.sync-splash-card {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 36px 40px;
+    max-width: 420px;
+    width: calc(100% - 48px);
     border-radius: 24px;
-    background: linear-gradient(135deg, #2563eb, #9333ea);
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(32px) saturate(180%);
+    -webkit-backdrop-filter: blur(32px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-top: 1px solid rgba(255, 255, 255, 0.32);
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    animation: syncSplashCardEntrance 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes syncSplashCardEntrance {
+    0% {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.sync-splash-icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.25);
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 12px 35px rgba(37, 99, 235, 0.5);
-    margin-bottom: 22px;
-    position: relative;
-}
-
-.sync-splash-ring i {
-    font-size: 38px;
+    margin-bottom: 18px;
     color: #ffffff;
+    font-size: 24px;
 }
 
 .sync-splash-title {
-    font-size: 28px;
-    font-weight: 800;
+    font-size: 22px;
+    font-weight: 700;
     letter-spacing: 2px;
-    margin: 0 0 6px 0;
-    background: linear-gradient(135deg, #ffffff, #60a5fa, #c084fc);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    margin: 0 0 4px 0;
+    color: #ffffff;
+    background: none;
+    -webkit-text-fill-color: initial;
     text-transform: uppercase;
 }
 
 .sync-splash-subtitle {
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 2px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
     color: rgba(255, 255, 255, 0.6);
-    margin: 0 0 28px 0;
+    margin: 0 0 24px 0;
     text-transform: uppercase;
 }
 
 .sync-splash-bar-track {
-    width: 240px;
-    height: 4px;
-    background: rgba(255, 255, 255, 0.1);
+    width: 220px;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.12);
     border-radius: 999px;
     overflow: hidden;
     position: relative;
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .sync-splash-bar-fill {
@@ -197,16 +227,16 @@ body.has-demo-notice .app-layout {
     left: 0;
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #2563eb, #a855f7, #38bdf8);
+    background: #ffffff;
     border-radius: 999px;
     transition: width 0.3s ease-out;
-    box-shadow: 0 0 10px rgba(59, 130, 246, 0.8);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
 }
 
 .sync-splash-status {
-    font-size: 13px;
-    color: rgba(255, 255, 255, 0.65);
-    min-height: 20px;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    min-height: 18px;
 }
 
 /* Glassmorphism Modal ("Popup de Vidro") */

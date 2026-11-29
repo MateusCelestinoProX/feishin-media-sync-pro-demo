@@ -36,15 +36,17 @@
         const splash = document.createElement('div');
         splash.id = 'sync-demo-splash';
         splash.innerHTML = `
-            <div class="sync-splash-ring">
-                <i class="fa-solid fa-arrows-rotate fa-spin"></i>
+            <div class="sync-splash-card">
+                <div class="sync-splash-icon-box">
+                    <i class="fa-solid fa-arrows-rotate fa-spin"></i>
+                </div>
+                <h1 class="sync-splash-title">Feishin Sync Pro</h1>
+                <div class="sync-splash-subtitle">Media Synchronization Studio</div>
+                <div class="sync-splash-bar-track">
+                    <div class="sync-splash-bar-fill" id="sync-splash-fill"></div>
+                </div>
+                <div class="sync-splash-status" id="sync-splash-msg">Iniciando simulador...</div>
             </div>
-            <h1 class="sync-splash-title">Feishin Sync Pro</h1>
-            <div class="sync-splash-subtitle">Native Android Client • VisionOS Liquid Glass</div>
-            <div class="sync-splash-bar-track">
-                <div class="sync-splash-bar-fill" id="sync-splash-fill"></div>
-            </div>
-            <div class="sync-splash-status" id="sync-splash-msg">Iniciando simulador Android...</div>
         `;
         document.body.appendChild(splash);
 
@@ -52,10 +54,9 @@
         const status = document.getElementById('sync-splash-msg');
 
         const milestones = [
-            { p: 25, msg: "Compilando shaders WebGL OGL (37 núcleos)..." },
-            { p: 55, msg: "Configurando ponte nativa Android Bridge..." },
-            { p: 85, msg: "Carregando topologia Liquid Glass..." },
-            { p: 100, msg: "Simulador pronto para teste." }
+            { p: 35, msg: "Compilando shaders WebGL..." },
+            { p: 70, msg: "Inicializando barramento de sincronização..." },
+            { p: 100, msg: "Pronto." }
         ];
 
         let idx = 0;
