@@ -1,16 +1,16 @@
 # Graph Report - feishin-media-sync-pro-demo  (2026-11-29)
 
 ## Corpus Check
-- 37 files · ~177,112 words
+- 37 files · ~177,312 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 4877 nodes · 11099 edges · 136 communities (96 shown, 37 thin omitted)
+- 4883 nodes · 11111 edges · 139 communities (100 shown, 34 thin omitted)
 - Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 719 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `c37c22e5`
+- Built from commit: `e32dcf87`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -19,25 +19,25 @@
 - sync-engine.ts
 - compilerOptions
 - 📱 Feishin Media Sync Pro — Aplicativo Android Nativo (Portfolio Demo)
-- webgl-backgrounds.js
+- assets/js/webgl-backgrounds.js
 - _
 - assets/js/vendor/three.min.js
 - js/vendor/three.min.js
 - _
 - js/webgl-backgrounds.js
 - tn
-- .constructor
-- ol
+- constructor
+- load
 - vt
-- Xe
-- en
+- .toJSON
+- se
 - St
 - U
 - ws
 - copy
-- .fromArray
+- .constructor
 - ar
-- W
+- pt
 - Lc
 - xc
 - app.js
@@ -47,70 +47,69 @@
 - .z
 - jc
 - AudioPlaybackService
-- it
-- ke
+- W
+- .intersectMeshes
 - ct
-- fe
-- V
+- ._onChangeCallback
+- .copy
 - .copy
 - ws
-- ml
-- zt
+- nl
+- .intersectMeshes
 - sn
 - yc
 - WebAppInterface
 - ls
 - MediaSyncManager
-- ya
-- se
-- constructor
+- ml
+- yt
+- e
 - Lt
 - yt
 - Ce
-- zl
+- .fromJSON
 - ks
-- us
+- Kn
 - vt
 - pt
 - copy
 - MediaSyncService
-- .dispatchEvent
+- ol
 - ._update
 - .update
 - pt
-- bt
+- ml
 - le
 - Ce
-- re
 - tn
 - yo
 - At
-- en
+- q
 - mr
-- jt
+- .dispatchEvent
 - nc
 - At
-- q
-- zl
+- be
+- .equals
 - en
 - Lt
 - ._update
-- .toJSON
-- Na
+- nl
+- bl
 - V
 - St
 - ar
-- Ne
+- bl
 - manifest.json
 - U
 - Lc
 - .toJSON
-- it
+- W
 - ks
-- q
+- be
 - tn
 - build_android_apk.sh
-- en
+- q
 - xc
 - SyncStorage
 - yc
@@ -119,34 +118,36 @@
 - Kn
 - build_feishin_sync_assets.py
 - app.js
-- W
+- pt
 - jc
-- ke
+- V
 - gradlew
 - .z
 - .update
-- je
+- ls
 - assets/demo-android-bridge.js
 - DirectMemoryGovernor
 - demo-android-bridge.js
-- ct
+- qc
 - yo
 - le
 - nc
-- zt
-- wo
-- qo
+- .fromJSON
+- .rotateOnAxis
+- Na
 - vercel.json
 - manifest.json
-- bind
+- fl
 - .rotateOnAxis
 - assets/demo-sync-ui.js
 - demo-sync-ui.js
 - fl
-- qc
-- bind
+- fo
+- bc
+- Al
 - ic
-- qo
+- Zc
+- rc
 - Zc
 
 ## God Nodes (most connected - your core abstractions)
@@ -176,7 +177,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (136 total, 37 thin omitted)
+## Communities (139 total, 34 thin omitted)
 
 ### Community 0 - "package.json"
 Cohesion: 0.11
@@ -194,25 +195,25 @@ Nodes (13): compilerOptions, declaration, esModuleInterop, forceConsistentCasing
 Cohesion: 0.29
 Nodes (6): 📥 Download Direto do APK de Produção:, 🛠️ Estrutura do Repositório, 🚀 Execução do Simulador Web, 📱 Feishin Media Sync Pro — Aplicativo Android Nativo (Portfolio Demo), ⚠️ Natureza do Software: Exclusivamente Android Nativo (.APK), ⚡ Recursos Nativos de Engenharia Android
 
-### Community 4 - "webgl-backgrounds.js"
+### Community 4 - "assets/js/webgl-backgrounds.js"
 Cohesion: 0.06
-Nodes (62): gt, buildStrandsPalette(), easePower2InOut(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity() (+54 more)
+Nodes (61): buildStrandsPalette(), easePower2InOut(), getOptimizedDPR(), hexToRgb(), hexToRgbArr(), initAcidSquares(), initAntigravity(), initAurora() (+53 more)
 
 ### Community 5 - "_"
 Cohesion: 0.03
 Nodes (51): _, ae(), at, bs(), bt(), ce(), ct(), dt (+43 more)
 
 ### Community 6 - "assets/js/vendor/three.min.js"
-Cohesion: 0.03
-Nodes (48): Vr(), _allocateTargets(), _applyPMREM(), bi(), _blur(), bs, $c(), _cleanup() (+40 more)
+Cohesion: 0.02
+Nodes (84): Vr(), _a, Ah, _allocateTargets(), ao(), _applyPMREM(), Ba, _blur() (+76 more)
 
 ### Community 7 - "js/vendor/three.min.js"
 Cohesion: 0.02
-Nodes (85): Vr(), Ah, _allocateTargets(), ao(), _applyPMREM(), Ba, _blur(), $c() (+77 more)
+Nodes (77): Vr(), _a, Ah, _allocateTargets(), ao(), _applyPMREM(), _blur(), br() (+69 more)
 
 ### Community 8 - "_"
 Cohesion: 0.03
-Nodes (53): _, ae(), at, bs(), bt(), ce(), ct(), dt (+45 more)
+Nodes (52): _, ae(), at, bs(), bt(), ce(), ct(), dt (+44 more)
 
 ### Community 9 - "js/webgl-backgrounds.js"
 Cohesion: 0.06
@@ -220,55 +221,55 @@ Nodes (62): gt, buildStrandsPalette(), easePower2InOut(), getOptimizedDPR(), hex
 
 ### Community 10 - "tn"
 Cohesion: 0.05
-Nodes (10): bo, dt(), $e(), is(), Ke(), ms(), Qe(), ss() (+2 more)
+Nodes (9): bo, dt(), $e(), ms(), Qe(), Rs, ss(), tn (+1 more)
 
-### Community 11 - ".constructor"
+### Community 11 - "constructor"
 Cohesion: 0.07
-Nodes (13): z(), ge, gs, mi(), m(), y(), oi(), M() (+5 more)
+Nodes (44): r(), ci, constructor(), d(), u(), y(), t(), gi() (+36 more)
 
-### Community 12 - "ol"
-Cohesion: 0.07
-Nodes (18): cl, hl, ic, load(), oc, ol, parse(), parseAnimations() (+10 more)
+### Community 12 - "load"
+Cohesion: 0.17
+Nodes (9): cl, load(), oc, parse(), parseAnimations(), parseGeometries(), parseShapes(), parseSkeletons() (+1 more)
 
 ### Community 13 - "vt"
-Cohesion: 0.04
-Nodes (8): $h(), Kh(), qh(), _textureToCubeUV(), tu(), Vs, vt, Yl
+Cohesion: 0.03
+Nodes (7): hs, kl, Ql, us(), w(), vt, Yl
 
-### Community 14 - "Xe"
+### Community 14 - ".toJSON"
 Cohesion: 0.09
-Nodes (8): _a, cs, Do, go, hs, Rs, Xe(), zo
+Nodes (3): ac, la, tc
 
-### Community 15 - "en"
-Cohesion: 0.08
-Nodes (10): ca, v(), en, Ga, mn, i(), Pa, Si() (+2 more)
+### Community 15 - "se"
+Cohesion: 0.04
+Nodes (14): en, hh, ia, V(), _s(), n(), se, Si() (+6 more)
 
 ### Community 17 - "U"
-Cohesion: 0.04
-Nodes (22): ai(), be(), ci(), di(), fi(), gi(), hi(), ii() (+14 more)
+Cohesion: 0.05
+Nodes (17): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+9 more)
 
 ### Community 18 - "ws"
-Cohesion: 0.07
-Nodes (47): j(), L(), tt(), dispose(), ds(), F(), G(), k() (+39 more)
+Cohesion: 0.05
+Nodes (52): j(), L(), tt(), bi(), bs, dispose(), ds(), F() (+44 more)
 
 ### Community 19 - "copy"
 Cohesion: 0.04
-Nodes (24): Aa, ai, bt, ci, clone(), copy(), ei, fi() (+16 more)
+Nodes (9): ri(), ai, clone(), copy(), ec, je, jn(), sc (+1 more)
 
-### Community 20 - ".fromArray"
-Cohesion: 0.05
-Nodes (6): bl, Da, ec, ia, jn(), la
+### Community 20 - ".constructor"
+Cohesion: 0.04
+Nodes (18): Re(), Aa, bt, ei, gs, la, li(), y() (+10 more)
 
 ### Community 21 - "ar"
 Cohesion: 0.16
 Nodes (3): ar, dr(), pr()
 
-### Community 22 - "W"
-Cohesion: 0.06
-Nodes (15): bi(), Fs(), _i(), on, pn, pt, rn, Si() (+7 more)
+### Community 22 - "pt"
+Cohesion: 0.08
+Nodes (9): bi(), _i(), pn, pt, Se(), Si(), Ti(), vi() (+1 more)
 
 ### Community 23 - "Lc"
-Cohesion: 0.08
-Nodes (4): bc, getInput(), getOutput(), Lc
+Cohesion: 0.10
+Nodes (3): getInput(), getOutput(), Lc
 
 ### Community 25 - "app.js"
 Cohesion: 0.18
@@ -278,6 +279,10 @@ Nodes (22): ALL_SHADERS, applyShader(), bootApp(), closeShaderModal(), currentSh
 Cohesion: 0.11
 Nodes (10): android.annotation.SuppressLint, android.app.Service, FloatingWidgetService, Intent, Override, WakeLock, android.content.Intent, android.view.View (+2 more)
 
+### Community 27 - "tn"
+Cohesion: 0.11
+Nodes (9): fr(), A(), E(), m(), v(), ns(), tn, tr (+1 more)
+
 ### Community 28 - "MainActivity"
 Cohesion: 0.10
 Nodes (12): Intent, Override, MainActivity, android.content.BroadcastReceiver, android.os.Bundle, android.webkit.WebView, android.widget.ProgressBar, androidx.activity.result.ActivityResultLauncher (+4 more)
@@ -286,45 +291,45 @@ Nodes (12): Intent, Override, MainActivity, android.content.BroadcastReceiver, a
 Cohesion: 0.08
 Nodes (4): Gs(), Hs(), qs(), Xs()
 
+### Community 31 - "jc"
+Cohesion: 0.05
+Nodes (5): bind(), bindSkeletons(), getValue(), jc, qc
+
 ### Community 32 - "AudioPlaybackService"
 Cohesion: 0.14
 Nodes (11): android.app.PendingIntent, AudioPlaybackService, Intent, Override, WakeLock, android.graphics.Bitmap, android.media.AudioFocusRequest, android.media.AudioManager (+3 more)
 
-### Community 33 - "it"
-Cohesion: 0.14
-Nodes (3): Ds(), it, St
+### Community 33 - "W"
+Cohesion: 0.11
+Nodes (6): Ds(), it, on, St, un, W
 
-### Community 34 - "ke"
-Cohesion: 0.10
-Nodes (11): er, fr(), A(), E(), m(), v(), ji(), ke (+3 more)
+### Community 34 - ".intersectMeshes"
+Cohesion: 0.14
+Nodes (3): cr, Fs(), ki()
 
 ### Community 35 - "ct"
-Cohesion: 0.13
+Cohesion: 0.14
 Nodes (4): ct(), es(), ns(), Mt()
 
-### Community 36 - "fe"
-Cohesion: 0.09
-Nodes (3): pe, fe, ge
-
-### Community 37 - "V"
+### Community 37 - ".copy"
 Cohesion: 0.04
-Nodes (18): cr, De(), he(), ki(), Lt, qi(), sr(), C() (+10 more)
+Nodes (30): er, fr(), A(), E(), m(), v(), he(), Ie() (+22 more)
 
 ### Community 38 - ".copy"
-Cohesion: 0.15
-Nodes (5): he(), Lt, Ot, ur(), ye()
+Cohesion: 0.06
+Nodes (18): er, he(), Ie(), ke, Lt, Ne(), or, Ot (+10 more)
 
 ### Community 39 - "ws"
-Cohesion: 0.06
-Nodes (58): j(), bi(), bs, ci, dispose(), ds(), F(), G() (+50 more)
+Cohesion: 0.05
+Nodes (57): j(), bi(), bs, dispose(), ds(), F(), G(), k() (+49 more)
 
-### Community 40 - "ml"
-Cohesion: 0.06
-Nodes (5): il(), Ll, ml, nl, Rl
+### Community 40 - "nl"
+Cohesion: 0.12
+Nodes (3): il(), Ll, nl
 
-### Community 41 - "zt"
-Cohesion: 0.21
-Nodes (4): Ie(), Ne(), or, zt
+### Community 41 - ".intersectMeshes"
+Cohesion: 0.15
+Nodes (3): cr, Fs(), ki()
 
 ### Community 42 - "sn"
 Cohesion: 0.05
@@ -334,117 +339,113 @@ Nodes (11): an, cn, dn, fn, hn, ln, on, pn (+3 more)
 Cohesion: 0.08
 Nodes (13): JSONObject, LocalMediaTrack, JSONObject, FolderStats, JSONObject, MediaSyncManager, SyncListener, UploadProgressCallback (+5 more)
 
-### Community 47 - "ya"
-Cohesion: 0.08
-Nodes (21): Ah, ao(), co(), eo(), fh, hh, ho(), io() (+13 more)
+### Community 47 - "ml"
+Cohesion: 0.10
+Nodes (3): ml, pl, Rl
 
-### Community 48 - "se"
-Cohesion: 0.03
-Nodes (9): we(), as(), Da, dl, ia, la, os(), se (+1 more)
+### Community 48 - "yt"
+Cohesion: 0.06
+Nodes (4): ct(), es(), ns(), yt
 
-### Community 49 - "constructor"
+### Community 49 - "e"
 Cohesion: 0.05
-Nodes (52): bindSkeletons(), br(), r(), cl, constructor(), d(), u(), v() (+44 more)
+Nodes (28): bindSkeletons(), cl, i(), dl, ei, hl, ic, ii (+20 more)
 
 ### Community 50 - "Lt"
 Cohesion: 0.03
-Nodes (10): S(), A(), ht(), Lt, Ne, re, rh, setDirection() (+2 more)
+Nodes (12): as(), Ea(), S(), A(), ht(), is(), Lt, Ne (+4 more)
 
 ### Community 52 - "Ce"
-Cohesion: 0.05
-Nodes (11): Ee(), Se(), Te(), Ce, Ql, qn, sh, Si() (+3 more)
+Cohesion: 0.03
+Nodes (16): _e(), Ce, Da, ge, hh, ia, qn, rt (+8 more)
 
-### Community 53 - "zl"
-Cohesion: 0.08
-Nodes (9): dc, n(), fo(), mo(), l(), parseShapes(), pc, po (+1 more)
+### Community 53 - ".fromJSON"
+Cohesion: 0.11
+Nodes (4): n(), el, parseShapes(), zl
 
 ### Community 54 - "ks"
 Cohesion: 0.10
 Nodes (3): ge(), ks, me()
 
-### Community 55 - "us"
-Cohesion: 0.05
-Nodes (12): clone(), fs, A(), Jl, kl, Kn, ts(), us() (+4 more)
+### Community 55 - "Kn"
+Cohesion: 0.13
+Nodes (4): fs, Jl, Kn, Yl
 
 ### Community 57 - "pt"
-Cohesion: 0.03
-Nodes (5): eh, je, jt(), pt(), Dt()
+Cohesion: 0.04
+Nodes (5): eh, jt(), Mh, pt(), Dt()
 
 ### Community 58 - "copy"
-Cohesion: 0.05
-Nodes (9): Aa, copy(), ec, jn(), Rs, _s(), n(), sc (+1 more)
+Cohesion: 0.03
+Nodes (22): Aa, ai, bo, bt, clone(), copy(), cs, ec (+14 more)
 
 ### Community 59 - "MediaSyncService"
 Cohesion: 0.13
 Nodes (10): android.app.Notification, android.app.NotificationManager, CustomFileObserver, Intent, Override, MediaSyncService, android.database.ContentObserver, android.os.FileObserver (+2 more)
 
-### Community 60 - ".dispatchEvent"
-Cohesion: 0.14
-Nodes (5): Re(), gs, o(), v(), ys
+### Community 60 - "ol"
+Cohesion: 0.12
+Nodes (8): hl, ol, parseImages(), setTexturePath(), sl, uc, ul, vc
 
 ### Community 62 - ".update"
 Cohesion: 0.16
 Nodes (4): cs, is, rr, Ys()
 
-### Community 64 - "bt"
-Cohesion: 0.07
-Nodes (13): bt, ei, s(), Et, ii, li(), ni, parseTextures() (+5 more)
+### Community 63 - "pt"
+Cohesion: 0.04
+Nodes (4): eh, Mh, mo(), pt()
 
 ### Community 66 - "Ce"
-Cohesion: 0.03
-Nodes (21): _e(), Ee(), ri(), Se(), as(), Ce, Ea(), fa (+13 more)
+Cohesion: 0.04
+Nodes (16): _e(), Ce, ci, fa, $l, parseObject(), pi(), p() (+8 more)
 
 ### Community 68 - "tn"
-Cohesion: 0.04
-Nodes (18): _a, bo, ca, cs, Do, dt(), $e(), go (+10 more)
+Cohesion: 0.05
+Nodes (9): Do, dt(), $e(), Ke(), ms(), Qe(), ss(), tn (+1 more)
 
-### Community 70 - "At"
-Cohesion: 0.06
-Nodes (4): pe, xe(), At, fe
+### Community 69 - "yo"
+Cohesion: 0.14
+Nodes (3): jo, qo, yo
+
+### Community 71 - "q"
+Cohesion: 0.09
+Nodes (6): As(), en, p(), gr, q, sn
 
 ### Community 72 - "mr"
 Cohesion: 0.15
 Nodes (4): kt(), mr, Ut(), yr
 
-### Community 76 - "q"
-Cohesion: 0.08
-Nodes (9): As(), br, p(), gr, K, kr, nr, q (+1 more)
-
-### Community 77 - "zl"
+### Community 73 - ".dispatchEvent"
 Cohesion: 0.13
-Nodes (7): n(), fo(), mo(), l(), parseShapes(), po, zl
+Nodes (5): Re(), gs, ts(), v(), ys
+
+### Community 76 - "be"
+Cohesion: 0.08
+Nodes (12): be(), br, gt, K, kr, nn(), nr, rn (+4 more)
+
+### Community 77 - ".equals"
+Cohesion: 0.10
+Nodes (5): n(), mo(), l(), po, zl
 
 ### Community 78 - "en"
-Cohesion: 0.06
-Nodes (6): Ea(), en, Ga, ls(), setFromCamera(), wh()
+Cohesion: 0.05
+Nodes (13): ri(), ca, v(), en, Ga, gn(), o(), mn (+5 more)
 
 ### Community 79 - "Lt"
-Cohesion: 0.03
-Nodes (4): S(), ht(), Lt, rh
+Cohesion: 0.02
+Nodes (15): ze, as(), Ea(), S(), A(), ht(), is(), je (+7 more)
 
 ### Community 80 - "._update"
-Cohesion: 0.13
-Nodes (3): jo, wo, xo
-
-### Community 81 - ".toJSON"
-Cohesion: 0.03
-Nodes (12): ac, Al, bl, el, fl, gl, Ll, ml (+4 more)
-
-### Community 82 - "Na"
-Cohesion: 0.18
-Nodes (5): Ba, Ko, Na, _o, to()
+Cohesion: 0.11
+Nodes (4): Ko, _o, wo, xo
 
 ### Community 83 - "V"
-Cohesion: 0.06
-Nodes (10): cr, De(), ki(), qi(), sr(), C(), et(), N() (+2 more)
+Cohesion: 0.08
+Nodes (4): De(), ji(), qi(), V
 
 ### Community 85 - "ar"
 Cohesion: 0.08
-Nodes (8): ar, dr(), kt(), mr, Ot, pr(), Ut(), yr
-
-### Community 86 - "Ne"
-Cohesion: 0.09
-Nodes (3): ri(), ai, Ne
+Nodes (7): ar, dr(), kt(), mr, pr(), Ut(), yr
 
 ### Community 87 - "manifest.json"
 Cohesion: 0.20
@@ -452,43 +453,47 @@ Nodes (9): background_color, description, display, icons, name, orientation, sho
 
 ### Community 88 - "U"
 Cohesion: 0.05
-Nodes (14): ai(), ci(), di(), gi(), hi(), ii(), li(), mi() (+6 more)
+Nodes (16): ai(), ci(), di(), fi(), gi(), hi(), ii(), li() (+8 more)
 
 ### Community 89 - "Lc"
 Cohesion: 0.08
 Nodes (4): bc, getInput(), getOutput(), Lc
 
 ### Community 90 - ".toJSON"
-Cohesion: 0.05
-Nodes (8): ac, Al, r(), dl, el, pl, tc, ts()
+Cohesion: 0.08
+Nodes (4): ac, Al, el, tc
 
-### Community 91 - "it"
-Cohesion: 0.16
-Nodes (3): Ds(), it, St
+### Community 91 - "W"
+Cohesion: 0.11
+Nodes (6): Ds(), it, on, St, un, W
 
 ### Community 92 - "ks"
 Cohesion: 0.10
 Nodes (3): ge(), ks, me()
 
-### Community 93 - "q"
-Cohesion: 0.08
-Nodes (8): As(), br, gr, K, kr, nr, q, zr
+### Community 93 - "be"
+Cohesion: 0.09
+Nodes (10): be(), br, K, kr, nr, rn, l(), zr (+2 more)
 
 ### Community 95 - "build_android_apk.sh"
 Cohesion: 0.33
 Nodes (5): ANDROID_HOME, BUILD_TOOLS, JAVA_HOME, PATH, build_android_apk.sh script
+
+### Community 96 - "q"
+Cohesion: 0.09
+Nodes (6): As(), en, p(), gr, q, sn
 
 ### Community 98 - "SyncStorage"
 Cohesion: 0.13
 Nodes (5): SyncStorage, android.content.Context, android.content.SharedPreferences, JSONArray, org.json.JSONArray
 
 ### Community 100 - "constructor"
-Cohesion: 0.07
-Nodes (48): ze, br(), constructor(), d(), u(), dc, i(), s() (+40 more)
+Cohesion: 0.05
+Nodes (49): ze, br(), ca, r(), co(), constructor(), d(), u() (+41 more)
 
 ### Community 101 - "sn"
-Cohesion: 0.04
-Nodes (12): an, cn, dn, fn, hn, ln, Mh, on (+4 more)
+Cohesion: 0.05
+Nodes (11): an, cn, dn, fn, hn, ln, on, pn (+3 more)
 
 ### Community 102 - "Kn"
 Cohesion: 0.11
@@ -502,13 +507,13 @@ Nodes (4): build_masters(), create_arrow(), export_all(), render_svg_to_png()
 Cohesion: 0.18
 Nodes (22): ALL_SHADERS, applyShader(), bootApp(), closeShaderModal(), currentShader, fetchVpsStats(), formatBytes(), formatRelativeTime() (+14 more)
 
-### Community 105 - "W"
-Cohesion: 0.05
-Nodes (19): be(), bi(), _i(), nn(), on, pn, pt, rn (+11 more)
+### Community 105 - "pt"
+Cohesion: 0.08
+Nodes (9): bi(), _i(), pn, pt, Se(), Si(), Ti(), vi() (+1 more)
 
-### Community 107 - "ke"
-Cohesion: 0.09
-Nodes (12): er, fr(), A(), E(), m(), v(), p(), ji() (+4 more)
+### Community 107 - "V"
+Cohesion: 0.08
+Nodes (4): De(), ji(), qi(), V
 
 ### Community 108 - "gradlew"
 Cohesion: 0.83
@@ -519,8 +524,8 @@ Cohesion: 0.08
 Nodes (4): Gs(), Hs(), qs(), Xs()
 
 ### Community 110 - ".update"
-Cohesion: 0.12
-Nodes (5): cs, Fs(), is, rr, Ys()
+Cohesion: 0.16
+Nodes (4): cs, is, rr, Ys()
 
 ### Community 112 - "assets/demo-android-bridge.js"
 Cohesion: 0.19
@@ -531,16 +536,24 @@ Cohesion: 0.47
 Nodes (3): DirectMemoryGovernor, android.os.SharedMemory, java.nio.ByteBuffer
 
 ### Community 114 - "demo-android-bridge.js"
-Cohesion: 0.19
-Nodes (9): allocateDedicatedRam(), cancelSync(), releaseDedicatedRam(), requestBatteryOptimizationExemption(), requestStoragePermissions(), setAutoSync(), showToast(), toggleFloatingBubble() (+1 more)
+Cohesion: 0.15
+Nodes (15): allocateDedicatedRam(), cancelSync(), click(), init(), playTone(), releaseDedicatedRam(), requestBatteryOptimizationExemption(), requestStoragePermissions() (+7 more)
 
-### Community 115 - "ct"
-Cohesion: 0.08
-Nodes (5): ct(), es(), ns(), qc, Mt()
+### Community 116 - "yo"
+Cohesion: 0.14
+Nodes (3): jo, qo, yo
 
-### Community 119 - "zt"
-Cohesion: 0.24
-Nodes (4): Ie(), Ne(), or, zt
+### Community 118 - "nc"
+Cohesion: 0.13
+Nodes (3): bind(), getValue(), nc
+
+### Community 120 - ".rotateOnAxis"
+Cohesion: 0.20
+Nodes (3): Ee(), Te(), xe()
+
+### Community 121 - "Na"
+Cohesion: 0.18
+Nodes (5): Ba, Ko, Na, _o, to()
 
 ### Community 124 - "vercel.json"
 Cohesion: 0.20
@@ -550,6 +563,10 @@ Nodes (9): buildCommand, cleanUrls, framework, headers, installCommand, outputDi
 Cohesion: 0.20
 Nodes (9): background_color, description, display, icons, name, orientation, short_name, start_url (+1 more)
 
+### Community 127 - ".rotateOnAxis"
+Cohesion: 0.22
+Nodes (3): Ee(), Te(), xe()
+
 ### Community 128 - "assets/demo-sync-ui.js"
 Cohesion: 0.36
 Nodes (6): checkApkPrompt(), closeApkModal(), createApkModal(), createSplashScreen(), exitSplash(), openApkModal()
@@ -558,23 +575,23 @@ Nodes (6): checkApkPrompt(), closeApkModal(), createApkModal(), createSplashScre
 Cohesion: 0.36
 Nodes (6): checkApkPrompt(), closeApkModal(), createApkModal(), createSplashScreen(), exitSplash(), openApkModal()
 
-### Community 132 - "bind"
-Cohesion: 0.33
-Nodes (4): bind(), bindSkeletons(), getValue(), parseSkeletons()
+### Community 131 - "fo"
+Cohesion: 0.32
+Nodes (3): fo(), l(), po
 
 ## Knowledge Gaps
 - **131 isolated node(s):** `NativeAndroid`, `ALL_SHADERS`, `currentShader`, `fe`, `Ei` (+126 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 1407 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **37 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **34 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `_` connect `_` to `webgl-backgrounds.js`, `assets/js/vendor/three.min.js`, `U`, `ar`, `W`, `tn`, `.z`, `it`, `ke`, `fe`, `.copy`, `zt`, `ks`, `.dispatchEvent`, `.update`, `le`, `Ce`, `en`, `mr`, `q`, `V`, `constructor`, `.rotateOnAxis`?**
+- **Why does `_` connect `_` to `assets/js/webgl-backgrounds.js`, `assets/js/vendor/three.min.js`, `U`, `copy`, `.constructor`, `ar`, `pt`, `tn`, `.z`, `W`, `.intersectMeshes`, `._onChangeCallback`, `.copy`, `ks`, `.update`, `le`, `Ce`, `q`, `mr`, `be`, `V`, `constructor`, `.rotateOnAxis`?**
   _High betweenness centrality (0.087) - this node is a cross-community bridge._
-- **Why does `_` connect `_` to `js/vendor/three.min.js`, `js/webgl-backgrounds.js`, `V`, `se`, `Ce`, `At`, `ar`, `Ne`, `U`, `it`, `ks`, `q`, `tn`, `en`, `W`, `ke`, `.z`, `.update`, `je`, `le`, `zt`?**
-  _High betweenness centrality (0.061) - this node is a cross-community bridge._
-- **Why does `ws()` connect `ws` to `ke`, `Ce`, `bind`, `constructor`, `assets/js/vendor/three.min.js`, `ct`, `yo`, `tn`, `vt`, `en`, `St`, `Lt`, `copy`, `.fromArray`, `pt`, `.dispatchEvent`?**
+- **Why does `_` connect `_` to `js/vendor/three.min.js`, `js/webgl-backgrounds.js`, `.copy`, `.intersectMeshes`, `Ce`, `.dispatchEvent`, `en`, `Lt`, `ar`, `U`, `W`, `ks`, `be`, `tn`, `q`, `pt`, `V`, `.z`, `.update`, `le`, `.rotateOnAxis`?**
+  _High betweenness centrality (0.063) - this node is a cross-community bridge._
+- **Why does `ws()` connect `ws` to `Ce`, `ct`, `constructor`, `yo`, `assets/js/vendor/three.min.js`, `tn`, `vt`, `se`, `St`, `Lt`, `copy`, `.constructor`, `pt`, `tn`?**
   _High betweenness centrality (0.038) - this node is a cross-community bridge._
 - **What connects `NativeAndroid`, `ALL_SHADERS`, `currentShader` to the rest of the system?**
   _131 weakly-connected nodes found - possible documentation gaps or missing edges._
@@ -582,5 +599,5 @@ _Questions this graph is uniquely positioned to answer:_
   _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
-- **Should `webgl-backgrounds.js` be split into smaller, more focused modules?**
-  _Cohesion score 0.060191518467852256 - nodes in this community are weakly interconnected._
+- **Should `assets/js/webgl-backgrounds.js` be split into smaller, more focused modules?**
+  _Cohesion score 0.06253585771658061 - nodes in this community are weakly interconnected._
