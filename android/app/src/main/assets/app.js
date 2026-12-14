@@ -481,9 +481,24 @@ const ALL_SHADERS = [
   "ancidsquares", "moltenmetal"
 ];
 
+function shuffleShaderList(items, avoidFirst) {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  if (avoidFirst && arr.length > 1 && arr[0] === avoidFirst) {
+    const swapIdx = 1 + Math.floor(Math.random() * (arr.length - 1));
+    [arr[0], arr[swapIdx]] = [arr[swapIdx], arr[0]];
+  }
+  return arr;
+}
+
 let currentShader = safeGetStorage('feishin_bg_shader', 'galaxybits');
 let shaderRotationTimer = null;
+let rotationQueue = shuffleShaderList(ALL_SHADERS);
 let rotationIndex = 0;
+let lastRotatedShader = null;
 let isRotationActive = (currentShader === 'galaxybits');
 let shaderRetryCount = 0;
 
@@ -597,9 +612,18 @@ function applyShader(type) {
 function startShaderRotation() {
   stopShaderRotation();
   isRotationActive = true;
+  if (!rotationQueue.length) {
+    rotationQueue = shuffleShaderList(ALL_SHADERS, lastRotatedShader);
+    rotationIndex = 0;
+  }
   const rotate = () => {
-    const next = ALL_SHADERS[rotationIndex % ALL_SHADERS.length];
+    if (rotationIndex >= rotationQueue.length) {
+      rotationQueue = shuffleShaderList(ALL_SHADERS, lastRotatedShader);
+      rotationIndex = 0;
+    }
+    const next = rotationQueue[rotationIndex] || ALL_SHADERS[0];
     rotationIndex++;
+    lastRotatedShader = next;
     applyShader(next);
   };
   rotate();
@@ -776,20 +800,25 @@ window.runAllShaderTests = async function() {
 
 function initBackgroundEngine() {
   setupShaderControls();
-  window.addEventListener('webgl-engine-ready', () => {
+  let engineStarted = false;
+  const startOnce = () => {
+    if (engineStarted) return;
+    engineStarted = true;
     if (isRotationActive) {
       startShaderRotation();
     } else {
       applyShader(currentShader);
     }
-  });
+  };
+
+  window.addEventListener('webgl-engine-ready', startOnce);
 
   // Fallback se o evento já disparou
   setTimeout(() => {
-    if (isRotationActive) {
-      startShaderRotation();
-    } else {
-      applyShader(currentShader);
+    if (!engineStarted && (typeof window.renderWebGLBackground === 'function' || !isRotationActive)) {
+      startOnce();
+    } else if (!engineStarted) {
+      startOnce();
     }
   }, 300);
 }

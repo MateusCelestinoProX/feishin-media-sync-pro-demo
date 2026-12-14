@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "android/app/src/main/assets/app.js": {
-    "mtime": 1797210945.4622598,
-    "seen": 1797210958.5940611,
-    "ast_hash": "a30c2137e89a85306a0eeb940dd6733f",
+    "mtime": 1797257704.6819594,
+    "seen": 1797268167.75121,
+    "ast_hash": "26b13556271fe409e2ec7aa5bfb17b74",
     "semantic_hash": ""
   },
   "android/app/src/main/assets/js/ogl.js": {
@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "android/app/src/main/assets/js/webgl-backgrounds.js": {
-    "mtime": 1797210898.528961,
-    "seen": 1797210958.594066,
-    "ast_hash": "714bd3d55106725466b652318d766a23",
+    "mtime": 1797266490.0985956,
+    "seen": 1797268167.75123,
+    "ast_hash": "937c52a13913378738780440a94ff0b5",
     "semantic_hash": ""
   },
   "android/app/src/main/assets/manifest.json": {
@@ -354,9 +354,9 @@
     "semantic_hash": ""
   },
   "app.js": {
-    "mtime": 1797210945.443454,
-    "seen": 1797210958.5940769,
-    "ast_hash": "a30c2137e89a85306a0eeb940dd6733f",
+    "mtime": 1797257699.286936,
+    "seen": 1797268167.751275,
+    "ast_hash": "26b13556271fe409e2ec7aa5bfb17b74",
     "semantic_hash": ""
   },
   "demo-android-bridge.js": {
@@ -384,9 +384,9 @@
     "semantic_hash": ""
   },
   "js/webgl-backgrounds.js": {
-    "mtime": 1797210898.6151729,
-    "seen": 1797210958.594082,
-    "ast_hash": "714bd3d55106725466b652318d766a23",
+    "mtime": 1797266476.8311515,
+    "seen": 1797268167.751296,
+    "ast_hash": "937c52a13913378738780440a94ff0b5",
     "semantic_hash": ""
   },
   "manifest.json": {

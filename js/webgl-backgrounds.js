@@ -325,12 +325,15 @@ function initStrands(ctn, opts = {}) {
   const geometry = new Triangle(gl);
   if (geometry.attributes.uv) delete geometry.attributes.uv;
 
+  const initW = Math.max(1, ctn.offsetWidth || window.innerWidth || 1);
+  const initH = Math.max(1, ctn.offsetHeight || window.innerHeight || 1);
+
   const program = new Program(gl, {
     vertex: STRANDS_VERT,
     fragment: STRANDS_FRAG,
     uniforms: {
       uTime: { value: 0 },
-      uResolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      uResolution: { value: [initW, initH] },
       uColors: { value: buildStrandsPalette(colors) },
       uColorCount: { value: Math.min(colors.length, MAX_COLORS) },
       uStrandCount: { value: Math.min(count, MAX_STRANDS) },
@@ -350,14 +353,14 @@ function initStrands(ctn, opts = {}) {
   });
 
   const mesh = new Mesh(gl, { geometry, program });
-  const renderTarget = new RenderTarget(gl, { width: ctn.offsetWidth, height: ctn.offsetHeight });
+  const renderTarget = new RenderTarget(gl, { width: initW, height: initH });
 
   const glassProgram = new Program(gl, {
     vertex: STRANDS_VERT,
     fragment: STRANDS_GLASS_FRAG,
     uniforms: {
       uScene: { value: renderTarget.texture },
-      uResolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      uResolution: { value: [initW, initH] },
       uRadius: { value: 0.46 * glassSize },
       uRefraction: { value: refraction },
       uDispersion: { value: dispersion }
@@ -2183,13 +2186,15 @@ function initDither(ctn, opts = {}) {
   ctn.appendChild(gl.canvas);
 
   const geometry = new Triangle(gl);
+  const initW = Math.max(1, ctn.offsetWidth || window.innerWidth || 1);
+  const initH = Math.max(1, ctn.offsetHeight || window.innerHeight || 1);
 
   const waveProgram = new Program(gl, {
     vertex: DITHER_WAVE_VERT,
     fragment: DITHER_WAVE_FRAG,
     uniforms: {
       time: { value: 0 },
-      resolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      resolution: { value: [initW, initH] },
       waveSpeed: { value: waveSpeed },
       waveFrequency: { value: waveFrequency },
       waveAmplitude: { value: waveAmplitude },
@@ -2201,14 +2206,14 @@ function initDither(ctn, opts = {}) {
   });
 
   const waveMesh = new Mesh(gl, { geometry, program: waveProgram });
-  const renderTarget = new RenderTarget(gl, { width: ctn.offsetWidth, height: ctn.offsetHeight });
+  const renderTarget = new RenderTarget(gl, { width: initW, height: initH });
 
   const ditherProgram = new Program(gl, {
     vertex: DITHER_WAVE_VERT,
     fragment: DITHER_SCREEN_FRAG,
     uniforms: {
       tDiffuse: { value: renderTarget.texture },
-      resolution: { value: [ctn.offsetWidth, ctn.offsetHeight] },
+      resolution: { value: [initW, initH] },
       colorNum: { value: colorNum },
       pixelSize: { value: pixelSize }
     }
@@ -10564,6 +10569,9 @@ window.initAcidSquares = initAcidSquares;
 window.initMoltenMetal = initMoltenMetal;
 window.initLightTunnel = initLightTunnel;
 window.webglTypes = webglTypes;
+window.getCurrentWebGLBackground = function() {
+  return currentActiveType || 'none';
+};
 
 // Auto-inicialização imediata do Shader WebGL GPU
 try {
@@ -10571,8 +10579,10 @@ try {
   if (container) {
     container.style.display = 'block';
   }
-  const defaultShader = localStorage.getItem('feishin_bg_shader') || localStorage.getItem('feishin_bg_category') || 'softaurora';
-  const target = (defaultShader === 'random' || defaultShader === 'galaxybits') ? 'softaurora' : defaultShader;
+  const defaultShader = localStorage.getItem('feishin_bg_shader') || localStorage.getItem('feishin_bg_category') || 'galaxybits';
+  const target = (defaultShader === 'random' || defaultShader === 'galaxybits')
+    ? webglTypes[Math.floor(Math.random() * webglTypes.length)]
+    : defaultShader;
   if (typeof window.renderWebGLBackground === 'function') {
     window.renderWebGLBackground(target);
   }
