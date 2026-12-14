@@ -481,7 +481,7 @@ const ALL_SHADERS = [
   "ancidsquares", "moltenmetal"
 ];
 
-let currentShader = safeGetStorage('feishin_bg_shader', 'softaurora');
+let currentShader = safeGetStorage('feishin_bg_shader', 'galaxybits');
 let shaderRotationTimer = null;
 let rotationIndex = 0;
 let isRotationActive = (currentShader === 'galaxybits');
@@ -603,7 +603,7 @@ function startShaderRotation() {
     applyShader(next);
   };
   rotate();
-  shaderRotationTimer = setInterval(rotate, 12000);
+  shaderRotationTimer = setInterval(rotate, 3000);
 }
 
 function stopShaderRotation() {
