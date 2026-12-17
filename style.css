@@ -73,6 +73,8 @@ body.android-apk {
 }
 
 #bg-webgl-container {
+  contain: strict;
+  will-change: auto;
   position: fixed;
   top: 0;
   left: 0;
@@ -429,8 +431,8 @@ body.android-apk {
 -------------------------------------------------------------------------- */
 .hero-sync-card {
   background: linear-gradient(180deg, rgba(22, 24, 36, 0.72) 0%, rgba(16, 17, 25, 0.62) 100%);
-  backdrop-filter: blur(28px) saturate(170%);
-  -webkit-backdrop-filter: blur(28px) saturate(170%);
+  backdrop-filter: blur(18px) saturate(170%);
+  -webkit-backdrop-filter: blur(18px) saturate(170%);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: var(--radius-lg);
   padding: 24px 20px;
@@ -938,8 +940,8 @@ input:checked + .slider:before {
   max-height: 85vh;
   overflow-y: auto;
   background: rgba(18, 19, 28, 0.94);
-  backdrop-filter: blur(32px) saturate(180%);
-  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-bottom: none;
   border-radius: var(--radius-lg) var(--radius-lg) 0 0;

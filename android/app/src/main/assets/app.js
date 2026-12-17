@@ -617,6 +617,7 @@ function startShaderRotation() {
     rotationIndex = 0;
   }
   const rotate = () => {
+    if (typeof document !== 'undefined' && document.hidden) return;
     if (rotationIndex >= rotationQueue.length) {
       rotationQueue = shuffleShaderList(ALL_SHADERS, lastRotatedShader);
       rotationIndex = 0;
