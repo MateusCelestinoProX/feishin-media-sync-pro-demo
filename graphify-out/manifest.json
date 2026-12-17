@@ -96,15 +96,15 @@
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/feishin/mediasync/MainActivity.java": {
-    "mtime": 1797210898.530372,
-    "seen": 1797210958.5940711,
-    "ast_hash": "877c5821beeb64ebe6a4fd3dec378c50",
+    "mtime": 1797359295.9124875,
+    "seen": 1797359374.991709,
+    "ast_hash": "21f0a130b12b31db189e558d87d42bba",
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/feishin/mediasync/WebAppInterface.java": {
-    "mtime": 1797210898.5309331,
-    "seen": 1797210958.594074,
-    "ast_hash": "26c9edd045ebec832533a325e18c0111",
+    "mtime": 1797359295.878351,
+    "seen": 1797359374.991713,
+    "ast_hash": "8e0c8de8018ff05dff1a890bb0f003e3",
     "semantic_hash": ""
   },
   "android/build.gradle": {
@@ -312,9 +312,9 @@
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/feishin/mediasync/MediaSyncManager.java": {
-    "mtime": 1797210898.530525,
-    "seen": 1797210958.594072,
-    "ast_hash": "acd60592dff8efbf068b0cec9dc60763",
+    "mtime": 1797468580.2561116,
+    "seen": 1797472247.830706,
+    "ast_hash": "793a330efd67e7310e9fd1b3f351a411",
     "semantic_hash": ""
   },
   "android/app/src/main/java/com/feishin/mediasync/MediaSyncService.java": {

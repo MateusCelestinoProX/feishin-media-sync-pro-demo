@@ -77,7 +77,6 @@ public class MediaSyncManager {
     private MediaSyncManager(Context context) {
         this.context = context;
         this.storage = new SyncStorage(context);
-        setupTrustAllSsl();
     }
 
     public void setListener(SyncListener listener) {
@@ -92,29 +91,13 @@ public class MediaSyncManager {
         return isSyncing.get();
     }
 
-    private void setupTrustAllSsl() {
-        try {
-            TrustManager[] trustAllCerts = new TrustManager[]{
-                    new X509TrustManager() {
-                        public X509Certificate[] getAcceptedIssuers() { return new X509Certificate[0]; }
-                        public void checkClientTrusted(X509Certificate[] certs, String authType) {}
-                        public void checkServerTrusted(X509Certificate[] certs, String authType) {}
-                    }
-            };
-            SSLContext sc = SSLContext.getInstance("TLS");
-            sc.init(null, trustAllCerts, new SecureRandom());
-            HttpsURLConnection.setDefaultSSLSocketFactory(sc.getSocketFactory());
-            HttpsURLConnection.setDefaultHostnameVerifier((hostname, session) -> true);
-        } catch (Exception e) {
-            Log.e(TAG, "SSL setup error: " + e.getMessage());
-        }
-    }
+    // Strict TLS validation enabled (no TrustManager bypass)
 
     public static final String VPS_TAILSCALE_IP = "100.99.207.96";
     public static final String VPS_TAILSCALE_HOST = "demo-navidrome.feishin.pro";
 
     private static SSLSocketFactory createSniSocketFactory(final String sniHost) {
-        final SSLSocketFactory defaultFactory = HttpsURLConnection.getDefaultSSLSocketFactory();
+        final SSLSocketFactory defaultFactory = (SSLSocketFactory) SSLSocketFactory.getDefault();
         return new SSLSocketFactory() {
             private java.net.Socket configureSni(java.net.Socket s) {
                 if (s instanceof SSLSocket && android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.N) {
@@ -178,16 +161,13 @@ public class MediaSyncManager {
                 if (conn instanceof HttpsURLConnection) {
                     HttpsURLConnection httpsConn = (HttpsURLConnection) conn;
                     httpsConn.setSSLSocketFactory(createSniSocketFactory(host));
-                    httpsConn.setHostnameVerifier((h, session) -> true);
+                    httpsConn.setHostnameVerifier((h, session) ->
+                            HttpsURLConnection.getDefaultHostnameVerifier().verify(host, session));
                 }
                 return conn;
             }
         }
-        HttpURLConnection conn = (HttpURLConnection) originalUrl.openConnection();
-        if (conn instanceof HttpsURLConnection) {
-            ((HttpsURLConnection) conn).setHostnameVerifier((h, session) -> true);
-        }
-        return conn;
+        return (HttpURLConnection) originalUrl.openConnection();
     }
 
     public List<File> getMonitoredDirectories() {
@@ -688,13 +668,15 @@ public class MediaSyncManager {
             conn.setRequestProperty("Content-Type", "multipart/form-data;boundary=" + boundary);
             conn.setRequestProperty("User-Agent", "FeishinMediaSyncAndroid/2.5");
             conn.setRequestProperty("X-SHA256", track.getSha256());
+            conn.setRequestProperty("X-File-Mtime", String.valueOf(track.getLastModified() / 1000L));
             conn.setConnectTimeout(15000);
             conn.setReadTimeout(120000);
             conn.setDoOutput(true);
 
             long fileLength = file.length();
+            String safeHeaderFilename = file.getName().replaceAll("[\\r\\n\"\\\\/]", "_");
             String header = twoHyphens + boundary + lineEnd
-                    + "Content-Disposition: form-data; name=\"file\"; filename=\"" + file.getName() + "\"" + lineEnd
+                    + "Content-Disposition: form-data; name=\"file\"; filename=\"" + safeHeaderFilename + "\"" + lineEnd
                     + "Content-Type: audio/mpeg" + lineEnd + lineEnd;
             String footer = lineEnd + twoHyphens + boundary + twoHyphens + lineEnd;
 

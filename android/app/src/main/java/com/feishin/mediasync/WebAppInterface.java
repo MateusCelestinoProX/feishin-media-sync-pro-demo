@@ -98,8 +98,21 @@ public class WebAppInterface {
 
     @JavascriptInterface
     public void setServerUrl(String url) {
-        MediaSyncManager.getInstance(activity).getStorage().setServerUrl(url);
-        showToast("Servidor atualizado: " + url);
+        if (url == null) return;
+        try {
+            android.net.Uri parsed = android.net.Uri.parse(url.trim());
+            String scheme = parsed.getScheme();
+            String host = parsed.getHost();
+            if (!"https".equalsIgnoreCase(scheme) || host == null
+                    || (!host.endsWith(".ts.net") && !host.endsWith(".feishin.pro"))) {
+                showToast("URL bloqueada por segurança (apenas HTTPS confiável).");
+                return;
+            }
+            MediaSyncManager.getInstance(activity).getStorage().setServerUrl(url.trim());
+            showToast("Servidor atualizado.");
+        } catch (Exception e) {
+            showToast("URL inválida.");
+        }
     }
 
     @JavascriptInterface
